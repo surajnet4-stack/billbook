@@ -8,6 +8,11 @@ The landing page opens at that link. Tap **Open BillBook** to open the app at
 `https://surajnet4-stack.github.io/billbook/app/`.
 The **Reports** tab is in the app, next to **Bills**.
 
+The **How to use** guide is at
+`https://surajnet4-stack.github.io/billbook/guide/`.
+It has the phone steps and the short video. The video file is
+`https://surajnet4-stack.github.io/billbook/promo/billbook-promo.mp4`.
+
 The site is hosted on GitHub Pages for free. The code is in the public repo
 [`surajnet4-stack/billbook`](https://github.com/surajnet4-stack/billbook).
 Open the landing page once with internet. After that, the app works offline.

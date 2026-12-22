@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to use BillBook — phone guide</title>
+  <meta name="description" content="How to use BillBook on your phone: open the link, add to home screen, add your shop name, make a bill, show the UPI QR, send on WhatsApp and see reports.">
+  <meta name="theme-color" content="#0b3a2e">
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./guide.css">
+  <script src="./guide.js" defer></script>
+</head>
+<body class="guide-page">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="BillBook — home">
+        <img class="brand-icon" src="../icon.svg" width="40" height="40" alt="">
+        <span class="brand-text">
+          <strong>BillBook</strong>
+          <small data-i18n="brandTag">Bills for small shops.</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a class="btn btn-small btn-amber header-cta" href="../app/"><span data-i18n="headerCta">Open app</span></a>
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch to Hindi" title="Switch to Hindi">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3 12h18"></path>
+            <path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path>
+          </svg>
+          <span id="lang-label" lang="hi">हिंदी</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Intro -->
+    <section class="guide-hero" aria-labelledby="guide-title">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span data-i18n="guideKicker">Phone guide</span>
+        </p>
+        <h1 id="guide-title" data-i18n="guideTitle">How to use BillBook</h1>
+        <p class="guide-lead" data-i18n="guideLead">Seven easy steps on your phone. Works on Android and iPhone.</p>
+
+        <div class="hero-actions guide-actions">
+          <a class="btn btn-amber btn-lg" href="../app/">
+            <span data-i18n="openApp">Open BillBook</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-white btn-lg" href="#video" data-i18n="watchVideo">Watch the video</a>
+        </div>
+
+        <p class="guide-lang-note" data-i18n="langNote">BillBook works in English and Hindi. Tap हिंदी at the top of the app to change the language.</p>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="guide-video" id="video" aria-labelledby="video-title">
+      <div class="container guide-video-inner">
+        <div class="guide-video-copy">
+          <p class="kicker" data-i18n="videoKicker">Short video</p>
+          <h2 id="video-title" data-i18n="videoTitle">See BillBook in use</h2>
+          <p class="video-lead" data-i18n="videoLead">45 seconds. Make a bill, show the UPI QR, send on WhatsApp, and check reports.</p>
+          <p class="video-note" data-i18n="videoNote">The video has English voice and subtitles.</p>
+        </div>
+        <div class="video-wrap">
+          <video class="promo-video" controls playsinline preload="metadata"
+                 poster="../promo/billbook-promo-poster.jpg" width="1080" height="1920"
+                 aria-label="BillBook promo video">
+            <source src="../promo/billbook-promo.mp4" type="video/mp4">
+            <a href="../promo/billbook-promo.mp4" data-i18n="videoFallback">Open the video file</a>
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="guide-steps-section" aria-label="Steps">
+      <div class="container">
+        <ol class="steps">
+
+          <li class="step" id="step-1">
+            <div class="step-copy">
+              <span class="step-num">01</span>
+              <h2 data-i18n="s1Title">Open the link</h2>
+              <p data-i18n="s1Text">Open https://surajnet4-stack.github.io/billbook/ in Chrome on Android or Safari on iPhone. Tap Open BillBook. The app opens. Tap Try with demo data to look around, or Set up shop to start.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/dashboard.jpg" data-i18n-src="./screenshots/hi/dashboard.jpg" width="780" height="1688"
+                   loading="lazy" alt="BillBook home dashboard with today's sales, this month's sales and the bottom menu"
+                   data-i18n-alt="s1Alt">
+            </figure>
+          </li>
+
+          <li class="step step-wide" id="step-2">
+            <div class="step-copy">
+              <span class="step-num">02</span>
+              <h2 data-i18n="s2Title">Add to home screen</h2>
+              <div class="os-grid">
+                <div class="os-card">
+                  <strong data-i18n="s2AndroidTitle">Android (Chrome)</strong>
+                  <p data-i18n="s2AndroidText">In the app, tap Install at the top, then tap Install again. If you do not see Install, open the three-dot menu and tap Add to Home screen.</p>
+                </div>
+                <div class="os-card">
+                  <strong data-i18n="s2IosTitle">iPhone (Safari)</strong>
+                  <p data-i18n="s2IosText">Tap the Share button (a square with an arrow). Scroll down and tap Add to Home Screen, then tap Add.</p>
+                </div>
+              </div>
+              <p class="step-extra" data-i18n="s2Extra">BillBook now opens from its own icon. After this, it works without internet.</p>
+            </div>
+          </li>
+
+          <li class="step" id="step-3">
+            <div class="step-copy">
+              <span class="step-num">03</span>
+              <h2 data-i18n="s3Title">Add your shop name</h2>
+              <p data-i18n="s3Text">Open Shop from the bottom bar. Type your shop name, phone and address. If you want a UPI QR on your bills, type your UPI ID too, like yourshop@okhdfcbank. Tap Save shop details.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/shop.jpg" data-i18n-src="./screenshots/hi/shop.jpg" width="780" height="1688"
+                   loading="lazy" alt="Shop setup screen with shop name, owner name, phone and address fields"
+                   data-i18n-alt="s3Alt">
+            </figure>
+          </li>
+
+          <li class="step" id="step-4">
+            <div class="step-copy">
+              <span class="step-num">04</span>
+              <h2 data-i18n="s4Title">Make your first bill</h2>
+              <p data-i18n="s4Text">Tap New bill. Type the customer name. Type the item name, quantity and rate. Tap Add item for more items. Check the total, then tap Save bill.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/bill-new.jpg" data-i18n-src="./screenshots/hi/bill-new.jpg" width="780" height="1688"
+                   loading="lazy" alt="New bill form with two items, quantity, rate, line totals and a grand total of ₹882.00"
+                   data-i18n-alt="s4Alt">
+            </figure>
+          </li>
+
+          <li class="step" id="step-5">
+            <div class="step-copy">
+              <span class="step-num">05</span>
+              <h2 data-i18n="s5Title">Show the UPI QR</h2>
+              <p data-i18n="s5Text">Open the bill from Bills. The UPI QR is near the bottom of the bill. Show the phone to your customer. They scan the QR with any UPI app and pay. You can also tap Pay by UPI.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/bill-qr.jpg" data-i18n-src="./screenshots/hi/bill-qr.jpg" width="780" height="1688"
+                   loading="lazy" alt="Bottom of a bill with a UPI QR code, Pay by UPI line and amount"
+                   data-i18n-alt="s5Alt">
+            </figure>
+          </li>
+
+          <li class="step" id="step-6">
+            <div class="step-copy">
+              <span class="step-num">06</span>
+              <h2 data-i18n="s6Title">Send the bill on WhatsApp</h2>
+              <p data-i18n="s6Text">Open the bill. Tap Share on WhatsApp. WhatsApp opens with the shop name, bill number, total and UPI ID. Pick the customer and tap Send.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/bill-pay.jpg" data-i18n-src="./screenshots/hi/bill-pay.jpg" width="780" height="1688"
+                   loading="lazy" alt="Top of a bill with Share on WhatsApp, Download PDF, Print and Pay by UPI buttons"
+                   data-i18n-alt="s6Alt">
+            </figure>
+          </li>
+
+          <li class="step" id="step-7">
+            <div class="step-copy">
+              <span class="step-num">07</span>
+              <h2 data-i18n="s7Title">See reports</h2>
+              <p data-i18n="s7Text">Tap Reports in the bottom bar. See today's sales, this week, this month and your top items. Use the buttons to change the dates.</p>
+            </div>
+            <figure class="step-shot">
+              <img src="./screenshots/reports.jpg" data-i18n-src="./screenshots/hi/reports.jpg" width="780" height="1688"
+                   loading="lazy" alt="Reports screen with today's sales, week total, month total, a 7-day bar chart and top items"
+                   data-i18n-alt="s7Alt">
+            </figure>
+          </li>
+
+        </ol>
+
+        <div class="guide-tip">
+          <h2 data-i18n="tipTitle">Keep a backup</h2>
+          <p data-i18n="tipText">Your bills stay on your phone. Open Settings → Backup JSON now and then. Keep the backup file safe. To move to a new phone, use Restore JSON in Settings.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../icon.svg" width="32" height="32" alt="">
+        <div>
+          <strong>BillBook</strong>
+          <span data-i18n="footerNote">Free offline bill maker for small shops.</span>
+        </div>
+      </div>
+      <div class="footer-right">
+        <p class="credit"><span data-i18n="footerCredit">Made by</span> <strong>Frz</strong></p>
+        <p class="footer-small"><a class="footer-link" href="../" data-i18n="footerHome">Home</a> · <a class="footer-link" href="../app/" data-i18n="footerApp">Open app</a> · <span data-i18n="footerNoTrack">No tracking scripts on this page.</span></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

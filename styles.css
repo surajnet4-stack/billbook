@@ -69,7 +69,8 @@ button {
 }
 
 #screens,
-#features {
+#features,
+#video {
   scroll-margin-top: 76px;
 }
 
@@ -1056,6 +1057,57 @@ a:focus-visible {
   margin: 0;
   color: #8fb0a3;
   font-size: 0.72rem;
+}
+
+/* ---------- Promo video ---------- */
+
+.promo {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+}
+
+.promo-wrap {
+  width: 100%;
+  max-width: 310px;
+  margin: 0 auto;
+}
+
+.promo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1080 / 1920;
+  border-radius: 22px;
+  background: #061b16;
+  box-shadow: 0 26px 46px -24px rgba(7, 38, 30, 0.55), 0 3px 10px rgba(7, 38, 30, 0.12);
+}
+
+.promo-note {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.promo-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.footer-links {
+  margin: 0;
+}
+
+.footer-link {
+  color: #cfe2d9;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-link:hover {
+  color: #fffdf8;
 }
 
 /* ---------- Hindi text adjustments ---------- */
