@@ -1,0 +1,33 @@
+name: Import BillBook site files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy site files from the published BillBook build
+        run: |
+          set -euo pipefail
+          base="https://billbook-l2srjm-preview.freebuff.site"
+          files="index.html styles.css landing.js icon.svg PUBLISH.md app/index.html app/sw.js app/manifest.webmanifest app/css/styles.css app/js/app.js app/js/i18n.js app/js/utils.js app/js/store.js app/js/pdf.js app/js/qr.js app/icons/icon.svg app/icons/icon-maskable.svg app/icons/icon-192.png app/icons/icon-512.png app/icons/icon-maskable-512.png app/icons/apple-touch-icon.png screenshots/dashboard.png screenshots/new-bill.png screenshots/bill-view.png screenshots/settings.png"
+          for f in $files; do
+            mkdir -p "$(dirname "$f")"
+            curl -fsSL --retry 4 --retry-delay 3 "$base/$f" -o "$f"
+          done
+          touch .nojekyll app/.nojekyll
+          git rm -q .github/workflows/import.yml
+          git config user.name "BillBook"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Add BillBook landing page and app"
+          git push
